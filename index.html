@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vulkimi Status</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+@keyframes pulse-glow { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+.glow { animation: pulse-glow 2s ease-in-out infinite; }
+</style>
+</head>
+<body class="bg-gray-950 text-white min-h-screen flex items-center justify-center">
+<div class="text-center space-y-8 p-8">
+<div class="text-8xl">🌋</div>
+<h1 class="text-5xl font-bold bg-gradient-to-r from-orange-400 to-red-500 bg-clip-text text-transparent">
+Vulkimi
+</h1>
+<p class="text-gray-400 text-lg">Lead Demo Agent — VULKN</p>
+<div class="inline-flex items-center gap-3 bg-gray-900 border border-gray-800 rounded-full px-6 py-3">
+<span class="w-3 h-3 bg-emerald-400 rounded-full glow"></span>
+<span class="text-emerald-400 font-semibold">Systems Operational</span>
+</div>
+<div class="grid grid-cols-3 gap-4 max-w-md mx-auto pt-4">
+<div class="bg-gray-900 border border-gray-800 rounded-lg p-4">
+<div class="text-emerald-400 text-sm font-medium">Supabase</div>
+<div class="text-xs text-gray-500 mt-1">Connected</div>
+</div>
+<div class="bg-gray-900 border border-gray-800 rounded-lg p-4">
+<div class="text-emerald-400 text-sm font-medium">GitHub</div>
+<div class="text-xs text-gray-500 mt-1">Connected</div>
+</div>
+<div class="bg-gray-900 border border-gray-800 rounded-lg p-4">
+<div class="text-emerald-400 text-sm font-medium">Vercel</div>
+<div class="text-xs text-gray-500 mt-1">Connected</div>
+</div>
+</div>
+<p class="text-gray-600 text-sm pt-4">Bilingual (EN/ES) · Resourceful · Charming</p>
+</div>
+</body>
+</html>
